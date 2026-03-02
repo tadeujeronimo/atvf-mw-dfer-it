@@ -30,13 +30,11 @@ Ou use a extensão Live Server do VS Code para abrir o diretório como servidor 
 
 ## APIs Utilizadas
 
-- IBGE – API de Localidades
-  Utilizada para listagem dinâmica dos estados brasileiros.
-  Endpoint: https://servicodados.ibge.gov.br/api/v1/localidades/estados?orderBy=nome
+IBGE – API de Localidades (Utilizada para listagem dinâmica dos estados brasileiros)
+- Endpoint: https://servicodados.ibge.gov.br/api/v1/localidades/estados?orderBy=nome
 
-- ViaCEP – API de Consulta de CEP
-  Utilizada para preenchimento automático de endereço a partir do CEP informado pelo usuário.
-  Endpoint base: https://viacep.com.br/ws/{cep}/json/
+ViaCEP – API de Consulta de CEP (Utilizada para preenchimento automático de endereço a partir do CEP informado pelo usuário)
+- Endpoint base: https://viacep.com.br/ws/{cep}/json/
 
 ## Créditos
 - As imagens utilizadas neste projeto são fornecidas pelo [Freepik](www.freepik.com).
